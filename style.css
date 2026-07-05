@@ -91,3 +91,7 @@ font-size:14px;
 color:#7A6A52;
 
 }
+.envelope.open{
+    transform: translateY(-30px) scale(1.03);
+    transition: 1s;
+}
